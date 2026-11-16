@@ -1,12 +1,52 @@
 {
-  "updatedAt": "2026-11-09",
+  "updatedAt": "2026-11-16",
   "items": [
+    {
+      "advisorId": "dario",
+      "type": "video",
+      "title": "Anthropic IPO Roadshow Video (covered)",
+      "url": "https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/",
+      "note": "On Nov 10, 2026 Anthropic kicked off its IPO roadshow, posting a video with Dario Amodei making growth predictions and detailing compute strategy and financials. Simon Willison's Nov 11 post breaks down what's notable in it.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "dario",
+      "type": "article",
+      "title": "Anthropic's IPO roadshow video takeaways: From the absurd to interesting",
+      "url": "https://www.constellationr.com/insights/news/anthropics-ipo-roadshow-video-takeaways-absurd-interesting",
+      "note": "Analysis of the November 2026 roadshow video, where CEO Dario Amodei outlines Anthropic Direct, a plan of leasing chips and running them in Anthropic built data centers, plus growth claims ahead of the IPO.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "daniela",
+      "type": "article",
+      "title": "Anthropic IPO: We now know how much Dario Amodei and Daniela Amodei are worth",
+      "url": "https://www.forbes.com.au/?p=211793",
+      "note": "Forbes Australia estimates, tied to Anthropic's IPO filing, put Daniela Amodei's stake at roughly 13.7 billion dollars.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "stanford",
+      "type": "article",
+      "title": "Stanford GSB profile of Dean Sarah Soule leading the schools AI push",
+      "url": "https://poetsandquants.com/?p=286777",
+      "note": "Poets&Quants piece dated Nov 5, 2026 on Stanford GSB Dean Sarah Soule, describing Stanford as closest among business schools to the AI revolution and detailing the school's enterprise AI agreement with Anthropic.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "chamath",
+      "type": "article",
+      "title": "Chamath Palihapitiya Warns AI Data Center Slowdown Could Be A 'Disproportionate' Blow To Anthropic And OpenAI",
+      "url": "https://stocktwits.com/news-articles/markets/equity/chamath-ai-data-center-slowdown-warning-blow-to-anthropic-openai/cNGovYiR9Ir",
+      "note": "Published November 8, 2026, Chamath argued that tightening scrutiny of new data center projects, citing a contested Cochise County, Arizona hearing over a proposed 6 gigawatt SpaceX linked facility, could disproportionately hurt neocloud companies and frontier AI labs like Anthropic and OpenAI.",
+      "date": "2026-11"
+    },
     {
       "advisorId": "chamath",
       "type": "podcast",
-      "title": "All-In Podcast REACTS to Democrat Sweep!",
-      "url": "https://podwise.ai/episodes/9333613",
-      "note": "Released November 4, 2026, Palihapitiya and his All-In co-hosts react live to the projected Democratic sweep of Congress in the 2026 midterms and discuss what it could mean for AI and data center policy.",
+      "title": "Midterm Blood Bath, $4T AI Sell Off, Data Center Freeze, What's Next for Trump",
+      "url": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/midterm-blood-bath-4t-ai-sell-off-data-center-freeze-what-s-next-for-trump",
+      "note": "All-In Podcast episode released November 7, 2026, recorded the morning after the US midterms. Chamath, Jason Calacanis, David Sacks and David Friedberg debate the election results, a roughly 4 trillion dollar AI sector market selloff, and new political pushback freezing data center approvals.",
       "date": "2026-11"
     },
     {
@@ -64,6 +104,38 @@
       "url": "https://www.smb.museum/en/museums-institutions/nationalgalerie/exhibitions/detail/ryuichi-sakamoto/",
       "note": "Still on view as of early November 2026, this first major European retrospective of Sakamoto fills roughly 1,500 square metres of the Rieckhallen at Hamburger Bahnhof Berlin with sound installations made with Shiro Takatani and Carsten Nicolai.",
       "date": "2026-11"
+    },
+    {
+      "advisorId": "dario",
+      "type": "article",
+      "title": "Anthropic S-1 risk factors: existential risk, Pentagon, Dario Amodei",
+      "url": "https://fortune.com/2026/10/26/anthropic-s1-risk-factors-existential-risk-pentagon-dario-amodei/",
+      "note": "Fortune's Oct 26, 2026 look at Anthropic's newly filed S-1, reporting the filing suggests Anthropic's safety commitments could come at shareholders' expense.",
+      "date": "2026-10"
+    },
+    {
+      "advisorId": "daniela",
+      "type": "interview",
+      "title": "'Nothing ever like this before': Daniela Amodei on Anthropic, Mythos and the IPO",
+      "url": "https://www.forbes.com.au/news/innovation/anthropic-ipo-daniela-amodei-opens-up-on-ai-and-mythos/",
+      "note": "Forbes Australia interview with Anthropic's president ahead of the IPO, where she discusses the restricted, staggered rollout of the Mythos model and why Australia matters to Anthropic's guardrails strategy.",
+      "date": "2026-10"
+    },
+    {
+      "advisorId": "sakamoto",
+      "type": "exhibition",
+      "title": "Otomo Yoshihide + YCAM New Exhibition Improvisation! (featuring tribute work DUO)",
+      "url": "https://www.tokyoartbeat.com/events/-/Otomo-Yoshihide-YCAM-New-Installations-Improvisation/863-ABBF-1/2026-10-17",
+      "note": "Group show at Yamaguchi Center for Arts and Media running October 17, 2026 to March 1, 2027, including a tribute piece titled DUO that pairs Otomo Yoshihide with Sakamoto, credited among the show's artists.",
+      "date": "2026-10"
+    },
+    {
+      "advisorId": "michelle",
+      "type": "article",
+      "title": "Michelle Obama pledges more than $1 million to girls' education organizations",
+      "url": "https://thegrio.com/2026/10/13/michelle-obama-girls-education-1-million-pledge/",
+      "note": "Announced October 11, 2026, International Day of the Girl, Michelle Obama's Girls Opportunity Alliance pledged over 1 million dollars to 25 grassroots organizations supporting girls' education and leadership across 15 countries.",
+      "date": "2026-10"
     },
     {
       "advisorId": "chamath",
@@ -536,6 +608,30 @@
       "url": "https://finance.yahoo.com/economy/articles/chamath-palihapitiya-warns-socialism-doomerism-183007574.html",
       "note": "Reported in early October 2026, this article covers Palihapitiya's comments that socialism, doomerism, and radicalism are the main forces that could shape the West's political future, continuing his recurring commentary on generational politics.",
       "date": "2026-10"
+    },
+    {
+      "advisorId": "lispector",
+      "type": "music",
+      "title": "Clarice Clarão (Moreno Veloso and Beatriz Azevedo)",
+      "url": "https://www.diariodepernambuco.com.br/viver/2026/09/11724578-moreno-veloso-e-beatriz-apresentam-espetaculo-que-celebra-clarice-lispector-no-recife.html",
+      "note": "Musical and spoken word show celebrating Clarice Lispector, performed by Moreno Veloso and Beatriz Azevedo at CAIXA Cultural Recife, September 23 to 26, 2026.",
+      "date": "2026-09"
+    },
+    {
+      "advisorId": "bloisi",
+      "type": "article",
+      "title": "Prosus appoints WeTransfer co-founder Nalden as chief product officer",
+      "url": "https://techcentral.co.za/prosus-ai-leadership-nalden-beinat-van-der-boor/286377/",
+      "note": "TechCentral reported on September 22, 2026 that Prosus hired WeTransfer co-founder Nalden as chief product officer, its most prominent outside hire yet as CEO Fabricio Bloisi rebuilds the group leadership around AI.",
+      "date": "2026-09"
+    },
+    {
+      "advisorId": "bloisi",
+      "type": "article",
+      "title": "Prosus CEO Bloisi's $100-million moonshot is slipping away",
+      "url": "https://techcentral.co.za/prosus-ceo-bloisis-100-million-moonshot-is-slipping-away/283105/",
+      "note": "TechCentral piece dated September 22, 2026 on how the combined Naspers and Prosus market value Fabricio Bloisi must double by mid 2028 to earn his 100 million dollar moonshot pay award has instead slipped, from about 100 billion dollars in March 2025 to 94 billion dollars in March 2026.",
+      "date": "2026-09"
     },
     {
       "advisorId": "michelle",
