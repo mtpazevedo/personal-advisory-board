@@ -1,6 +1,158 @@
 {
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-11-23",
   "items": [
+    {
+      "advisorId": "dario",
+      "type": "article",
+      "title": "Anthropic prices initial public offering",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "note": "Anthropic's own announcement that it priced its IPO at 83 dollars per share on November 18, 2026, above its 70 to 78 dollar target range, valuing the public benefit corporation at roughly 1.5 trillion dollars ahead of its Nasdaq debut under ticker ANT.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "daniela",
+      "type": "article",
+      "title": "Anthropic IPO takeaways: ANT debuts with $1.8 trillion market cap in landmark moment for AI",
+      "url": "https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html",
+      "note": "CNBC's live coverage of the November 19, 2026 Nasdaq debut quotes Daniela Amodei calling the IPO one stop on the journey for Anthropic and noting that more than half of the Fortune 500 now use Claude.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "dario",
+      "type": "article",
+      "title": "From anti-war physicist to AI power broker, Amodei takes his safety approach public",
+      "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/19/from-anti-war-physicist-to-ai-power-broker-amodei-takes-his-safety-approach-public",
+      "note": "Reuters profile published the day of Anthropic's Nasdaq debut, covering Dario Amodei's path from physicist to CEO, his past standoff with the Pentagon over military use of Anthropic's models, and criticism of his safety first stance from both AI safety advocates and accelerationist executives.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "dario",
+      "type": "article",
+      "title": "At Anthropic's $81 Billion Nasdaq Debut, Dario Amodei Spoke About His Father",
+      "url": "https://openthemagazine.com/world/at-anthropics-81-billion-nasdaq-debut-dario-amodei-spoke-about-his-father",
+      "note": "Coverage of Amodei's remarks at the Nasdaq opening bell on November 19, 2026, where he tied AI's potential for medical breakthroughs to a personal story about his father and reaffirmed that Anthropic would keep AI development under human control despite commercial pressure.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "daniela",
+      "type": "article",
+      "title": "After Anthropic's IPO, Daniela Amodei is now the world's 15th richest woman",
+      "url": "https://fortune.com/2026/11/20/daniela-amodei-anthropic-ipo-richest-woman-billionaire-safety/",
+      "note": "Fortune piece following Anthropic's Nasdaq debut reporting Daniela Amodei's new net worth and quoting her saying a key reason for going public is to get more people invested in building AI responsibly.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "stanford",
+      "type": "article",
+      "title": "Stanford's 100-year AI study says scaling is running out of road",
+      "url": "https://thenextweb.com/news/stanford-ai100-report-2026-ai-goes-mainstream",
+      "note": "Stanford HAI released the third AI100 One Hundred Year Study on Artificial Intelligence report, AI Goes Mainstream: The Scaling Era and the Rise of Generative AI, around November 10, 2026, arguing continued scaling is hitting data and compute cost limits.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "naval",
+      "type": "article",
+      "title": "Angel investor Naval Ravikant weighs in on Huang's Nvidia exit",
+      "url": "https://americanbazaaronline.com/2026/11/12/angel-investor-naval-ravikant-weighs-in-on-huangs-nvidia-exit-492167/",
+      "note": "After Nvidia announced on November 12, 2026 that Jensen Huang had resigned as CEO after 33 years, Naval Ravikant commented that replacing a founder who built and led a company that long is not simply a matter of installing another executive.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "sakamoto",
+      "type": "music",
+      "title": "Ryuichi Sakamoto | Dialogue",
+      "url": "https://www.tokyoartbeat.com/events/-/Ryuichi-Sakamoto-Dialogue/mon-takanawa-the-museum-of-narratives/2026-12-24",
+      "note": "General ticket sales opened November 21, 2026 for this MoN Takanawa program that recreates Sakamoto's final recorded piano performances live, with one segment built by pianist Hayato Sumino and media artist Daito Manabe, running December 24 to 26, 2026.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "sakamoto",
+      "type": "exhibition",
+      "title": "Feel the Sound",
+      "url": "https://www.fashionsnap.com/article/2026-11-19/feel-the-sound-japan-mon-takanawa/",
+      "note": "An immersive sound exhibition co-produced with London's Barbican Centre opened November 20, 2026 at MoN Takanawa in Tokyo, marking its Japan debut, and includes a collaborative work by Ryuichi Sakamoto and longtime collaborator Daito Manabe. Runs through March 22, 2027.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "rosa",
+      "type": "book",
+      "title": "Launches of Anatomia do Grande Sertão and No Rastro de Rosa at the Academia Pernambucana de Letras",
+      "url": "https://www.folhape.com.br/cultura/academia-pernambucana-de-letras-promove-lancamentos-de-livros/524187/",
+      "note": "The Academia Pernambucana de Letras in Recife hosted free public launches tied to its ongoing Lendo Guimaraes Rosa project, Anatomia do Grande Sertao by Paulo Salles on November 17, 2026, and No Rastro de Rosa by Sylvia Leite on November 21, 2026.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "lispector",
+      "type": "book",
+      "title": "Covert Joy: Selected Stories (paperback edition)",
+      "url": "https://www.ndbooks.com/book/covert-joy-selected-stories/",
+      "note": "New Directions issued a paperback edition of Covert Joy, a twenty story selection of Clarice Lispector's short fiction, with a listed release date of November 10, 2026.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "bloisi",
+      "type": "article",
+      "title": "A Year to Forget for Naspers and Prosus",
+      "url": "https://www.timeslive.co.za/news/business/2026-11-14-a-year-to-forget-for-naspers-and-prosus/",
+      "note": "TimesLive reports Naspers and Prosus shares are each down roughly a third in 2026, tracking a steep Tencent decline, and details CEO Fabricio Bloisi's 100 million dollar share award tied to doubling the group's combined market value to 168 billion dollars by 2028, a target that has gotten harder to hit.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "chouinard",
+      "type": "podcast",
+      "title": "How Environmental and Commercial Goals Coexist at Outdoor Apparel Company Patagonia",
+      "url": "https://www.spglobal.com/sustainable1/en/podcasts/how-environmental-and-commercial-goals-coexist-at-outdoor-apparel-company-patagonia",
+      "note": "S&P Global's All Things Sustainable podcast features Patagonia VP of Global Product Footprint Matt Dwyer discussing how the company balances environmental mission with business goals, referencing the 2022 restructuring in which Yvon Chouinard transferred ownership to the Patagonia Purpose Trust and the Holdfast Collective.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "chamath",
+      "type": "podcast",
+      "title": "Freedom vs. Safety: Axon CEO Rick Smith on the Future of Policing",
+      "url": "https://www.shortform.com/podcast/episode/all-in-with-chamath-jason-sacks-friedberg-2026-11-10-episode-summary-freedom-vs-safety-axon-ceo-rick-smith-on-the-future-of-policing",
+      "note": "All-In Podcast episode released November 10, 2026 with Chamath Palihapitiya and co-hosts interviewing Axon CEO Rick Smith about surveillance, AI in policing, and the balance between public safety and civil liberties.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "chamath",
+      "type": "interview",
+      "title": "Chamath Palihapitiya on Tetragrammaton with Rick Rubin",
+      "url": "https://podwise.ai/episodes/9311709",
+      "note": "Long-form interview episode of Rick Rubin's Tetragrammaton podcast with Chamath Palihapitiya, listed with a release date of November 4, 2026 and running just over two hours, touching on investing intuition, character, and markets.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "stanford",
+      "type": "article",
+      "title": "How to Fix a Broken Hierarchy from the Inside",
+      "url": "https://www.gsb.stanford.edu/insights/how-fix-broken-hierarchy-inside",
+      "note": "Stanford GSB Insights piece published around October 22, 2026 in which organizational behavior professor Nir Halevy, drawing on his book Level Up, explains what makes hierarchies dysfunctional and how to repair them from within rather than abandoning hierarchy altogether.",
+      "date": "2026-10"
+    },
+    {
+      "advisorId": "socrates",
+      "type": "article",
+      "title": "Everybody Hated Socrates",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/10/everybody-hated-socrates/416633/",
+      "note": "Nextgov covers an experiment by UC Berkeley neuroscientist Vivienne Ming who deliberately built a withholding, question-only AI tutor modeled on the Socratic method, which despite being disliked by users and failing benchmarks produced the largest learning gains of any model tested in her study.",
+      "date": "2026-10"
+    },
+    {
+      "advisorId": "gurley",
+      "type": "podcast",
+      "title": "Jensen Huang: Does AI Revenue Justify Capex, '27 AI Bottlenecks, Singularity, Open vs Closed & more",
+      "url": "https://www.radio.de/podcast/bg2pod",
+      "note": "BG2Pod episode co-hosted by Bill Gurley and Brad Gerstner, dated October 15, 2026, an interview with Jensen Huang on AI capital spending, bottlenecks expected in 2027, and open versus closed AI models.",
+      "date": "2026-10"
+    },
+    {
+      "advisorId": "chouinard",
+      "type": "article",
+      "title": "Patagonia, Tribes and Conservationists Reopen Suit to Block Utah National Monuments Reduction",
+      "url": "https://www.sltrib.com/news/environment/2026/09/02/patagonia-sues-trump-admin-over/",
+      "note": "Patagonia and co-plaintiffs filed to amend a long-running lawsuit challenging a July 2026 proclamation that cut Bears Ears National Monument by about 91 percent, continuing environmental litigation tied to the company Chouinard founded.",
+      "date": "2026-09"
+    },
     {
       "advisorId": "dario",
       "type": "video",
