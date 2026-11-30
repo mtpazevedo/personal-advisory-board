@@ -1,6 +1,118 @@
 {
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "items": [
+    {
+      "advisorId": "lispector",
+      "type": "exhibition",
+      "title": "Peça teatral sobre Clarice Lispector chega a Curitiba neste fim de semana",
+      "url": "https://www.bemparana.com.br/cultura/peca-teatral-sobre-clarice-lispector-chega-a-curitiba-neste-fim-de-semana/",
+      "note": "Beth Goulart brings her solo show Simplesmente Eu, Clarice Lispector to Teatro Sesc da Esquina in Curitiba on November 21 and 22, 2026, playing Clarice and four of her female characters.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "sakamoto",
+      "type": "exhibition",
+      "title": "30 Years, 30 Hours: Hamburger Bahnhof anniversary weekend featuring Sakamoto's seeing sound, hearing time",
+      "url": "https://www.visitberlin.de/en/event/ryuichi-sakamoto-seeing-sound-hearing-time",
+      "note": "Hamburger Bahnhof marked its 30th anniversary November 14 to 15, 2026 with free round the clock admission, including a screening of the concert film async tied to Sakamoto's ongoing European retrospective seeing sound, hearing time.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "michelle",
+      "type": "podcast",
+      "title": "IMO with Michelle Obama and Craig Robinson: Trevor Noah, Define Your Own Reality",
+      "url": "https://briefly.co.za/entertainment/celebrities/258877-trevor-noah-blames-apartheid-sit-michelle-obama-craig-robinson-what-racism/",
+      "note": "Episode released around November 11, 2026, in which Trevor Noah discusses the 10th anniversary of his memoir Born a Crime and growing up under apartheid, with Michelle Obama and Craig Robinson.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "stanford",
+      "type": "article",
+      "title": "What Founders Learn from the IPO Next Door",
+      "url": "https://www.gsb.stanford.edu/insights/what-founders-learn-ipo-next-door",
+      "note": "Stanford GSB Insights piece published November 19, 2026 on research by accounting professors Jung Ho Choi and Jinhwan Kim finding that a local IPO is followed by a rise in nearby business registrations, drawing on over 11,000 US IPOs from 1988 to 2016.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "stanford",
+      "type": "article",
+      "title": "The United States' Hidden $29 Trillion Asset",
+      "url": "https://www.gsb.stanford.edu/insights/united-states-hidden-29-trillion-asset",
+      "note": "Stanford GSB Insights article published November 17, 2026 featuring finance professor Arvind Krishnamurthy's research estimating the dollar's reserve currency status is worth about 29 trillion dollars to the US economy, and that the premium has been shrinking since 2023.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "stanford",
+      "type": "article",
+      "title": "A Wake-Up Call on Cyber Risk as AI Ups the Stakes",
+      "url": "https://www.gsb.stanford.edu/insights/wake-call-cyber-risk-ai-ups-stakes",
+      "note": "Stanford GSB Insights piece published November 16, 2026 discussing a Journal of Economic Perspectives article by Susan Athey and coauthors on whether market forces push firms to improve cybersecurity as AI raises the stakes.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "dario",
+      "type": "article",
+      "title": "Inside Anthropic’s culture clash: Effective Altruists, IPO hopefuls, and an acrimonious split with the safety movement that helped create it",
+      "url": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
+      "note": "Fortune's November 28, 2026 feature examines tension inside Anthropic between its effective altruist and AI safety roots and its post IPO commercial ambitions, reporting the company says Dario and Daniela Amodei never formally identified as effective altruists.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "daniela",
+      "type": "article",
+      "title": "Inside Anthropic’s culture clash: Effective Altruists, IPO hopefuls, and an acrimonious split with the safety movement that helped create it",
+      "url": "https://fortune.com/2026/11/28/anthropic-ipo-culture-clash-ai-safety-effective-altruism/",
+      "note": "The same November 28, 2026 Fortune feature on Anthropic’s internal culture clash covers Daniela Amodei’s role alongside her brother as the company moves from its effective altruist and safety roots into life as a public company.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "daniela",
+      "type": "video",
+      "title": "Anthropic president commends Wellesley's motto in unseen video address",
+      "url": "https://thewellesleynews.com/24519/news-investigation/anthropic-president-commends-wellesleys-motto-in-unseen-video-address/",
+      "note": "The Wellesley News reported on a five minute video address Daniela Amodei recorded for her alma mater, dated around November 16, 2026, in which she argued for industry wide AI transparency rules and independent expert checks.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "dario",
+      "type": "article",
+      "title": "Anthropic’s $3.4 billion deal for gas powered data centers, the largest of its kind, ahead of planned IPO",
+      "url": "https://fortune.com/2026/11/10/anthropic-3-4-billion-deal-gas-data-centers-ai-ipo/",
+      "note": "Fortune reported November 10, 2026 that Anthropic committed 3.4 billion dollars for about 1.7 gigawatts of gas fired generators to secure data center power ahead of its IPO.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "dario",
+      "type": "video",
+      "title": "Anthropic's Dario Amodei uses IPO pitch to promise AI will eliminate cancer and Alzheimer's within a decade",
+      "url": "https://www.techspot.com/news/114530-anthropic-dario-amodei-uses-ipo-pitch-promise-ai.html",
+      "note": "TechSpot reported November 12, 2026 that Amodei's IPO roadshow video, which began circulating November 10, predicted cancer, Alzheimer's, heart disease and mental illness would be relics of the past within less than a decade, drawing pushback from medical researchers.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "dario",
+      "type": "article",
+      "title": "The Making of Dario Amodei",
+      "url": "https://dnyuz.com/2026/11/05/the-making-of-dario-amodei/",
+      "note": "A syndicated New York Times profile, dated November 5, 2026, traces how rationalist and effective altruist circles shaped Amodei's views, and reports he declined through a company representative to be interviewed.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "chamath",
+      "type": "article",
+      "title": "Anthropic: Can It Keep Its Lead?",
+      "url": "https://research.socialcapital.com/authors/chamath-palihapitiya",
+      "note": "Social Capital Research piece by Chamath Palihapitiya dated November 18, 2026, opening with an anecdote about new Anthropic hires once being recommended The Making of the Atomic Bomb, examining whether Anthropic can keep its AI lead.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "chamath",
+      "type": "article",
+      "title": "Anthropic Just Crossed Its AI Threshold",
+      "url": "https://research.socialcapital.com/authors/chamath-palihapitiya",
+      "note": "Social Capital Research piece by Chamath Palihapitiya dated November 16, 2026, listed on his author page alongside his other recent Anthropic and AI infrastructure commentary.",
+      "date": "2026-11"
+    },
     {
       "advisorId": "dario",
       "type": "article",
@@ -122,38 +234,6 @@
       "date": "2026-11"
     },
     {
-      "advisorId": "stanford",
-      "type": "article",
-      "title": "How to Fix a Broken Hierarchy from the Inside",
-      "url": "https://www.gsb.stanford.edu/insights/how-fix-broken-hierarchy-inside",
-      "note": "Stanford GSB Insights piece published around October 22, 2026 in which organizational behavior professor Nir Halevy, drawing on his book Level Up, explains what makes hierarchies dysfunctional and how to repair them from within rather than abandoning hierarchy altogether.",
-      "date": "2026-10"
-    },
-    {
-      "advisorId": "socrates",
-      "type": "article",
-      "title": "Everybody Hated Socrates",
-      "url": "https://www.nextgov.com/artificial-intelligence/2026/10/everybody-hated-socrates/416633/",
-      "note": "Nextgov covers an experiment by UC Berkeley neuroscientist Vivienne Ming who deliberately built a withholding, question-only AI tutor modeled on the Socratic method, which despite being disliked by users and failing benchmarks produced the largest learning gains of any model tested in her study.",
-      "date": "2026-10"
-    },
-    {
-      "advisorId": "gurley",
-      "type": "podcast",
-      "title": "Jensen Huang: Does AI Revenue Justify Capex, '27 AI Bottlenecks, Singularity, Open vs Closed & more",
-      "url": "https://www.radio.de/podcast/bg2pod",
-      "note": "BG2Pod episode co-hosted by Bill Gurley and Brad Gerstner, dated October 15, 2026, an interview with Jensen Huang on AI capital spending, bottlenecks expected in 2027, and open versus closed AI models.",
-      "date": "2026-10"
-    },
-    {
-      "advisorId": "chouinard",
-      "type": "article",
-      "title": "Patagonia, Tribes and Conservationists Reopen Suit to Block Utah National Monuments Reduction",
-      "url": "https://www.sltrib.com/news/environment/2026/09/02/patagonia-sues-trump-admin-over/",
-      "note": "Patagonia and co-plaintiffs filed to amend a long-running lawsuit challenging a July 2026 proclamation that cut Bears Ears National Monument by about 91 percent, continuing environmental litigation tied to the company Chouinard founded.",
-      "date": "2026-09"
-    },
-    {
       "advisorId": "dario",
       "type": "video",
       "title": "Anthropic IPO Roadshow Video (covered)",
@@ -256,6 +336,30 @@
       "url": "https://www.smb.museum/en/museums-institutions/nationalgalerie/exhibitions/detail/ryuichi-sakamoto/",
       "note": "Still on view as of early November 2026, this first major European retrospective of Sakamoto fills roughly 1,500 square metres of the Rieckhallen at Hamburger Bahnhof Berlin with sound installations made with Shiro Takatani and Carsten Nicolai.",
       "date": "2026-11"
+    },
+    {
+      "advisorId": "stanford",
+      "type": "article",
+      "title": "How to Fix a Broken Hierarchy from the Inside",
+      "url": "https://www.gsb.stanford.edu/insights/how-fix-broken-hierarchy-inside",
+      "note": "Stanford GSB Insights piece published around October 22, 2026 in which organizational behavior professor Nir Halevy, drawing on his book Level Up, explains what makes hierarchies dysfunctional and how to repair them from within rather than abandoning hierarchy altogether.",
+      "date": "2026-10"
+    },
+    {
+      "advisorId": "socrates",
+      "type": "article",
+      "title": "Everybody Hated Socrates",
+      "url": "https://www.nextgov.com/artificial-intelligence/2026/10/everybody-hated-socrates/416633/",
+      "note": "Nextgov covers an experiment by UC Berkeley neuroscientist Vivienne Ming who deliberately built a withholding, question-only AI tutor modeled on the Socratic method, which despite being disliked by users and failing benchmarks produced the largest learning gains of any model tested in her study.",
+      "date": "2026-10"
+    },
+    {
+      "advisorId": "gurley",
+      "type": "podcast",
+      "title": "Jensen Huang: Does AI Revenue Justify Capex, '27 AI Bottlenecks, Singularity, Open vs Closed & more",
+      "url": "https://www.radio.de/podcast/bg2pod",
+      "note": "BG2Pod episode co-hosted by Bill Gurley and Brad Gerstner, dated October 15, 2026, an interview with Jensen Huang on AI capital spending, bottlenecks expected in 2027, and open versus closed AI models.",
+      "date": "2026-10"
     },
     {
       "advisorId": "dario",
@@ -770,155 +874,11 @@
       "date": "2026-09"
     },
     {
-      "advisorId": "bloisi",
-      "type": "article",
-      "title": "Prosus appoints WeTransfer co-founder Nalden as chief product officer",
-      "url": "https://techcentral.co.za/prosus-ai-leadership-nalden-beinat-van-der-boor/286377/",
-      "note": "TechCentral reported on September 22, 2026 that Prosus hired WeTransfer co-founder Nalden as chief product officer, its most prominent outside hire yet as CEO Fabricio Bloisi rebuilds the group leadership around AI.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "bloisi",
-      "type": "article",
-      "title": "Prosus CEO Bloisi's $100-million moonshot is slipping away",
-      "url": "https://techcentral.co.za/prosus-ceo-bloisis-100-million-moonshot-is-slipping-away/283105/",
-      "note": "TechCentral piece dated September 22, 2026 on how the combined Naspers and Prosus market value Fabricio Bloisi must double by mid 2028 to earn his 100 million dollar moonshot pay award has instead slipped, from about 100 billion dollars in March 2025 to 94 billion dollars in March 2026.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "michelle",
-      "type": "podcast",
-      "title": "Living Unapologetically with Sharon Stone (IMO with Michelle Obama and Craig Robinson)",
-      "url": "https://www.imopod.com/episodes",
-      "note": "Sharon Stone joined Michelle Obama and Craig Robinson on the IMO podcast, released September 30, 2026, to discuss her childhood, Hollywood career, and aging publicly.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "dario",
-      "type": "article",
-      "title": "Anthropic founders to keep 50.1% of votes after IPO through Founder LLC",
-      "url": "https://thenextweb.com/news/anthropic-founder-llc-voting-control-ipo",
-      "note": "Reported around September 30, 2026, Anthropic's IPO filing shows its seven co-founders will retain 50.1 percent voting control after going public through a new Founder LLC holding a special Class F share.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "stanford",
-      "type": "article",
-      "title": "The Clean Energy Bottleneck Isn't Technology. It's Market Design.",
-      "url": "https://www.gsb.stanford.edu/insights/clean-energy-bottleneck-isnt-technology-its-market-design",
-      "note": "Published September 30, 2026 on Stanford GSB Insights, featuring economist Omer Karaduman's research arguing clean energy deployment is held back by market design and interconnection queue bottlenecks, not cost.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "dario",
-      "type": "article",
-      "title": "Anthropic's $2 trillion IPO S-1 prospectus has leaked, and it shows steep losses",
-      "url": "https://fortune.com/2026/09/29/anthropic-ipo-s-1-prospectus-income-statement/",
-      "note": "A leaked draft of Anthropic's IPO prospectus, reported September 29, 2026, shows about 4.6 billion dollars in 2025 revenue, an operating loss over 8 billion dollars, a 42 billion dollar net loss, and over 518 billion dollars in cloud commitments.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "dario",
-      "type": "article",
-      "title": "Top AI executives sign commitment to 'self-police' after meeting at White House",
-      "url": "https://www.cnn.com/2026/09/29/business/amodei-huang-karp-trump",
-      "note": "At a White House AI lunch hosted by Trump on September 29, 2026, Nvidia's Jensen Huang privately confronted Amodei over his public AI risk warnings, while Amodei held his ground and the group signed a self-policing commitment.",
-      "date": "2026-09"
-    },
-    {
       "advisorId": "sakamoto",
       "type": "article",
       "title": "Ryuichi Sakamoto Is the Artist Behind the Mask",
       "url": "https://music.newcity.com/2026/09/29/ryuichi-sakamoto-is-the-artist-behind-the-mask/",
       "note": "Published September 29, 2026 by Newcity Music, this profile engages with Sakamoto's newly published English memoir Music Sets You Free and his artistic legacy.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "chouinard",
-      "type": "article",
-      "title": "\"If You Don't Risk Your Neck, You Haven't Made a Commitment\": Patagonia Founder Yvon Chouinard on Living with Intent",
-      "url": "https://www.outsideonline.com/culture/books-media/yvon-chouinard-jimmy-chin/",
-      "note": "An excerpt from Jimmy Chin's book Rules to Live By, published September 28, 2026, profiles Chouinard's philosophy on risk taking and keeping Patagonia intentionally small.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "socrates",
-      "type": "essay",
-      "title": "Socrates Would Thrive in the Age of AI",
-      "url": "https://franciscan.edu/franciscan-professor-says-ai-could-return-higher-education-to-its-socratic-roots-in-wall-street-journal/",
-      "note": "A Wall Street Journal op-ed by Dr. Stephen Lewarne, published September 28, 2026, argues AI shifts the scarce resource in education from information to judgment, making the case for Socratic style oral exams.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "stanford",
-      "type": "article",
-      "title": "The Supreme Court Isn't Immune to Public Opinion",
-      "url": "https://www.gsb.stanford.edu/insights/supreme-court-isnt-immune-public-opinion",
-      "note": "Published September 28, 2026 on Stanford GSB Insights, covering a new book by GSB professor Neil Malhotra and coauthors showing the Supreme Court moderates its rulings to track public opinion even as it has grown more conservative.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "socrates",
-      "type": "article",
-      "title": "AI is forcing universities to revive Socratic oral exams and debates",
-      "url": "http://www.washingtonexaminer.com/restoring-america/patriotism-unity/4740303/ai-forcing-universities-socratic-method/",
-      "note": "Published around September 28, 2026, this piece argues that since AI makes written assignments unreliable, universities are reviving oral exams, live debate, and Socratic classroom dialogue.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "dario",
-      "type": "article",
-      "title": "Anthropic CEO Amodei to Meet Trump as AI Safety Fears Rise",
-      "url": "https://www.bloomberg.com/news/articles/2026-09-27/anthropic-s-amodei-to-meet-trump-with-ai-safety-concerns-rising",
-      "note": "Bloomberg reported on September 27, 2026 on Amodei's first private White House dinner with President Trump, coming after months of tension between Amodei and the administration over AI safety and regulation.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "stanford",
-      "type": "article",
-      "title": "The Tests That Grade AI May Be Getting It Wrong",
-      "url": "https://hai.stanford.edu/news/the-tests-that-grade-ai-may-be-getting-it-wrong",
-      "note": "Published September 25, 2026, this Stanford HAI piece covers research applying measurement science and psychometrics to AI benchmarks, finding many widely used benchmarks do not reliably measure what their names claim.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "daniela",
-      "type": "article",
-      "title": "Anthropic's founders seek voting control ahead of IPO",
-      "url": "https://techcrunch.com/2026/09/25/anthropics-founders-seek-voting-control-ahead-of-ipo/",
-      "note": "Published September 25, 2026, reporting that Anthropic's seven co-founders, including Daniela and Dario Amodei, are asking shareholders to approve special shares giving them 50.1 percent combined voting control ahead of the IPO.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "gurley",
-      "type": "article",
-      "title": "Bill Gurley: The Greatest Uninvestigated Catastrophe in Human History",
-      "url": "https://advisoranalyst.com/2026/09/23/bill-gurley-the-greatest-uninvestigated-catastrophe-in-human-history.html/",
-      "note": "Published September 23, 2026, covering Gurley's All-In Summit talk arguing COVID-19 is the largest catastrophe in modern history that has never received a genuine, independent root cause investigation.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "chamath",
-      "type": "article",
-      "title": "Billionaire Chamath Palihapitiya Speaks at M-A",
-      "url": "https://machronicle.com/billionaire-chamath-palihapitiya-speaks-at-m-a/",
-      "note": "Published after his September 23, 2026 talk to the Menlo-Atherton High School Investment Club, where Chamath spoke about his upbringing, investing lessons, and risk taking before taking student questions.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "stanford",
-      "type": "article",
-      "title": "Can AI Be Slowed Down? Stanford HAI Experts Weigh the Risks, Rules and Race Ahead",
-      "url": "https://hai.stanford.edu/news/can-ai-be-slowed-down-stanford-hai-experts-weigh-the-risks-rules-and-race-ahead",
-      "note": "Stanford HAI writeup of a panel discussion published around September 22, 2026, featuring Rob Reich, Surya Ganguli, and Diyi Yang debating whether a broad AI capability slowdown is achievable.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "stone",
-      "type": "article",
-      "title": "TIME Names Inaugural List of Executives of the Year: Tech and Data (Elizabeth Stone profile)",
-      "url": "https://time.com/collection/executives-of-the-year-tech-data/2026/elizabeth-stone/",
-      "note": "Published September 22, 2026, this TIME profile names Netflix Chief Product and Technology Officer Elizabeth Stone to its inaugural Executives of the Year list, quoting her that 'the future of entertainment is impossible to define as one thing.'",
       "date": "2026-09"
     },
     {
@@ -930,91 +890,11 @@
       "date": "2026-09"
     },
     {
-      "advisorId": "chamath",
-      "type": "podcast",
-      "title": "Naveen Rao: 4D Computing, AI's Energy Wall & Beating Biology",
-      "url": "https://www.youtube.com/watch?v=yAsrMA_ADPc",
-      "note": "All-In podcast episode published September 21, 2026, with Chamath hosting a conversation with Unconventional AI's Naveen Rao about energy as AI's real bottleneck and a dynamical computing chip that uses far less power than conventional chips.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "socrates",
-      "type": "essay",
-      "title": "AI is the mirror. The Sutras are the questions. Socrates is still asking.",
-      "url": "https://americanbazaaronline.com/2026/09/21/ai-is-the-mirror-the-sutra-are-the-questions-socrates-is-still-asking-488556/",
-      "note": "Published September 21, 2026 by Sreedhar Potarazu, this essay argues AI can become a modern Socratic interlocutor, questioning assumptions and evidence, or its opposite, an assistant that just affirms users.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "gurley",
-      "type": "video",
-      "title": "Bill Gurley: Searching for Feynman (All-In Summit 2026)",
-      "url": "https://www.youtube.com/watch?v=A4Q7zAayW20",
-      "note": "Gurley delivered this talk at the All-In Summit around September 19, 2026, comparing Richard Feynman's Challenger Commission work, the Boeing 737 MAX MCAS failure, and AI as three different responses to institutional accountability failure.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "gurley",
-      "type": "article",
-      "title": "Bill Gurley's 'Searching for Feynman' and the Institutional Verification Problem in AI",
-      "url": "https://fourweekmba.com/ai-bill-gurley-searching-feynman-institutional-verification-ai/",
-      "note": "Published September 19, 2026 on FourWeekMBA, analyzing Gurley's talk as a single pattern of institutional verification failures across Feynman's O-ring demonstration, the Boeing MCAS cover-up, and AI governance.",
-      "date": "2026-09"
-    },
-    {
       "advisorId": "sakamoto",
       "type": "music",
       "title": "12 Conversations (Ryuichi Sakamoto & Alva Noto)",
       "url": "https://noton.info/product/n-068/",
       "note": "Noton released this collaborative album of piano and electronics dialogues between Sakamoto and Carsten Nicolai on September 18, 2026, recorded during the 2022 sessions for Sakamoto's final solo album 12.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "stanford",
-      "type": "article",
-      "title": "Almost Every Job Has Tasks That AI Can Change",
-      "url": "https://www.gsb.stanford.edu/insights/almost-every-job-has-tasks-ai-can-change",
-      "note": "Stanford GSB Insights published this piece around September 17, 2026 featuring economist Erik Brynjolfsson arguing that AI's transformation of work is only beginning and institutions are not yet prepared for it.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "chamath",
-      "type": "podcast",
-      "title": "Brad Gerstner: No AI Bubble, Semis Eat the Nasdaq & AI's Take Off Problem",
-      "url": "https://www.youtube.com/watch?v=PJrntzMA4iQ",
-      "note": "All-In podcast episode published September 17, 2026, featuring the hosts with guest Brad Gerstner debating whether AI valuations are a bubble and the compute build out needed to sustain the AI trade.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "daniela",
-      "type": "article",
-      "title": "Forbes 400: The 10 Richest Women In America 2026",
-      "url": "https://www.forbes.com/sites/andreamurphy/2026/09/17/the-10-richest-women-in-america-2026/",
-      "note": "Forbes reported on September 17, 2026 that Anthropic president Daniela Amodei, 39, entered the Forbes 400 for the first time with an estimated 15.5 billion dollar fortune, the youngest woman on the list.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "michelle",
-      "type": "podcast",
-      "title": "Embracing a New Era with H.E.R. (IMO with Michelle Obama and Craig Robinson)",
-      "url": "https://open.spotify.com/show/71mvGXupfKcmO6jlmOJQTP",
-      "note": "In this September 16, 2026 episode of her IMO podcast with brother Craig Robinson, Michelle Obama talks with Grammy winner H.E.R. about her first voice acting role and growing up Filipino American.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "chouinard",
-      "type": "book",
-      "title": "Dirtbag Billionaire: How Yvon Chouinard Built Patagonia, Made a Fortune, and Gave It All Away (paperback)",
-      "url": "https://www.simonandschuster.com/books/Dirtbag-Billionaire/David-Gelles/9781668032268",
-      "note": "David Gelles' biography of Chouinard was released in paperback on September 15, 2026, prompting renewed press coverage of his life and Patagonia's 2022 ownership giveaway.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "dario",
-      "type": "essay",
-      "title": "We Must Pace the Frontier",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
-      "note": "Dario Amodei published this essay on September 12, 2026 arguing the AI industry should deliberately slow the pace of capability improvements, with Anthropic unilaterally committing to give outside evaluators permanent, employee level access.",
       "date": "2026-09"
     },
     {
@@ -1026,43 +906,11 @@
       "date": "2026-09"
     },
     {
-      "advisorId": "socrates",
-      "type": "article",
-      "title": "The Socrates Agent",
-      "url": "https://danielmiessler.com/blog/the-socrates-agent",
-      "note": "Writer Daniel Miessler published this piece on September 8, 2026 describing an AI agent design modeled on the Socratic method, built to teach by asking questions rather than giving answers.",
-      "date": "2026-09"
-    },
-    {
       "advisorId": "lispector",
       "type": "quote",
       "title": "\"Li todos os livros dela e é a melhor escritora do século XX\", diz Björk sobre Clarice Lispector",
       "url": "https://jornalnota.com.br/2026/09/04/li-todos-os-livros-dela-e-considero-a-melhor-escritora-do-seculo-xx-diz-bjork-sobre-clarice-lispector/",
       "note": "Published September 4, 2026, reporting that Bjork is composing a new song inspired by A Paixao Segundo G.H. and calling Lispector the best writer of the 20th century.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "chouinard",
-      "type": "article",
-      "title": "Patagonia Joins Lawsuit Against Trump's Order Shrinking Utah National Monuments",
-      "url": "https://www.forbes.com/sites/zacharyfolk/2026/09/02/patagonia-joins-lawsuit-against-trumps-order-shrinking-utah-national-monuments/",
-      "note": "On September 2, 2026, Patagonia, the company Chouinard founded, sued the Trump administration with seven environmental and Indigenous rights groups over its order cutting Bears Ears National Monument by roughly 91 percent.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "bloisi",
-      "type": "article",
-      "title": "Prosus names AI and technology leaders building the next chapter",
-      "url": "https://www.prosus.com/news-insights/2026/prosus-names-ai-and-technology-leaders-building-the-next-chapter",
-      "note": "Prosus Group CEO Fabricio Bloisi announced around September 22-23, 2026 a new AI and technology leadership team, saying he wants Prosus to ship like a startup and learn like a platform, ten times faster.",
-      "date": "2026-09"
-    },
-    {
-      "advisorId": "gurley",
-      "type": "article",
-      "title": "Anthropic CEO Dario Amodei has a flawed view of AI regulation, heavyweight tech investor Bill Gurley warns",
-      "url": "https://finance.yahoo.com/technology/article/anthropic-ceo-dario-amodei-has-a-flawed-view-of-ai-regulation-heavyweight-tech-investor-bill-gurley-warns-113759873.html",
-      "note": "Published around mid-September 2026, this piece reports Gurley's criticism of Amodei's AI regulation proposal, arguing regulatory capture caused failures like the Boeing 737 MAX crashes and any AI regulator needs real authority.",
       "date": "2026-09"
     },
     {
