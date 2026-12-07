@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "items": [
+    {
+      "advisorId": "sakamoto",
+      "type": "music",
+      "title": "Sakamoto | 1996 tribute concert tour, Portugal",
+      "url": "https://www.visitportugal.com/en/node/519755",
+      "note": "A piano, violin and cello trio led by pianist Joao Vasco performs selections from Sakamoto's album 1996 using the original scores, touring Portuguese venues including Porto's Casa da Musica on December 9, 2026 and Caldas da Rainha on December 12, 2026.",
+      "date": "2026-12"
+    },
+    {
+      "advisorId": "rosa",
+      "type": "exhibition",
+      "title": "Espetáculo circense Lembrança da Delicadeza encerra turnê em Goiânia",
+      "url": "https://www.maisgoias.com.br/divirta-se/teatro/espetaculo-circense-inspirado-em-guimaraes-rosa-tera-sessoes-gratuitas-em-goias/",
+      "note": "Lucienne Machado's circus and literature solo inspired by Grande Sertao Veredas, part of the novel's 70th anniversary programming, closes its tour with a free session at Teatro de Bolso LaCena in Goiania on December 8, 2026, with Libras interpretation.",
+      "date": "2026-12"
+    },
+    {
+      "advisorId": "stanford",
+      "type": "article",
+      "title": "Getting Company Culture Right Takes Time. It's Worth It.",
+      "url": "https://www.gsb.stanford.edu/insights/getting-company-culture-right-takes-time-its-worth-it",
+      "note": "Stanford GSB Insights piece published December 2, 2026, an interview with organizational behavior professor Glenn Carroll on his new book Making Organizational Culture Great, co-written with Jennifer Chatman.",
+      "date": "2026-12"
+    },
+    {
+      "advisorId": "dario",
+      "type": "article",
+      "title": "Anthropic Delays Next AI Model's Training, Puts Speed Limit on Self-Improving AI",
+      "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
+      "note": "Dario Amodei announced on November 30, 2026 that Anthropic is pushing back pretraining of its next frontier model from November to January, a delay of at least six weeks, to strengthen security and alignment work.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "dario",
+      "type": "article",
+      "title": "Anthropic CEO Names 5 Principles for AI Rules as Democrats Eye Oversight",
+      "url": "https://www.newsweek.com/anthropic-ceo-names-5-principles-for-ai-rules-as-democrats-eye-oversight-12779312",
+      "note": "In the same essay announcing the training delay, published around November 30, 2026, Amodei laid out five principles for federal AI legislation, including giving regulators authority to block training or deployment of models judged too dangerous.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "bloisi",
+      "type": "article",
+      "title": "Prosus: The long game in Brazil, first flicker at JET, and a new earnings yardstick",
+      "url": "https://www.dailymaverick.co.za/article/2026-11-26-prosus-the-long-game-in-brazil-first-flicker-at-jet-and-new-earnings-yardstick/",
+      "note": "Daily Maverick's November 26, 2026 analysis of Prosus half year results to September 30, 2026 reports ecosystem revenue up 59 percent to 5.7 billion dollars and free cash flow of 1.1 billion dollars, quoting CEO Fabricio Bloisi saying Prosus can become the operating system for local businesses across its ecosystem.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "chamath",
+      "type": "essay",
+      "title": "Physical AI: From Digital Intelligence to Physical Intelligence",
+      "url": "https://research.socialcapital.com/authors/chamath-palihapitiya",
+      "note": "A Deep Dive piece by Chamath Palihapitiya published November 25, 2026, on the shift from digital AI systems toward physically embodied intelligence.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "chamath",
+      "type": "article",
+      "title": "AI is doing more of its own R&D",
+      "url": "https://research.socialcapital.com/authors/chamath-palihapitiya",
+      "note": "Chamath Palihapitiya's What I Read This Week column, published November 23, 2026, on AI systems increasingly contributing to their own research and development.",
+      "date": "2026-11"
+    },
     {
       "advisorId": "lispector",
       "type": "exhibition",
@@ -335,6 +399,22 @@
       "title": "Ryuichi Sakamoto: seeing sound, hearing time",
       "url": "https://www.smb.museum/en/museums-institutions/nationalgalerie/exhibitions/detail/ryuichi-sakamoto/",
       "note": "Still on view as of early November 2026, this first major European retrospective of Sakamoto fills roughly 1,500 square metres of the Rieckhallen at Hamburger Bahnhof Berlin with sound installations made with Shiro Takatani and Carsten Nicolai.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "stanford",
+      "type": "article",
+      "title": "AI Has Entered the Boardroom. Who's Overseeing It?",
+      "url": "https://www.gsb.stanford.edu/insights/ai-has-entered-boardroom-whos-overseeing-it",
+      "note": "Stanford GSB Insights piece published November 10, 2026 on a survey by Karen Ebert Matthys and colleagues finding boards discuss and use AI but lack a systematic oversight approach.",
+      "date": "2026-11"
+    },
+    {
+      "advisorId": "lispector",
+      "type": "exhibition",
+      "title": "Beth Goulart incorpora o amor e os mistérios de Clarice",
+      "url": "https://www.correiodamanha.com.br/nacional/distrito-federal/cultura-df/2026/11/332753-beth-goulart-incorpora-o-amor-e-os-misterios-de-clarice.html",
+      "note": "Beth Goulart performed her solo show Simplesmente Eu, Clarice Lispector at Teatro SESC Paulo Gracindo in Gama, near Brasilia, on November 7 and 8, 2026, with free tickets distributed at the box office.",
       "date": "2026-11"
     },
     {
@@ -920,14 +1000,6 @@
       "url": "https://www.japantimes.co.jp/culture/2026/09/07/books/ryuichi-sakamoto-biography-english/",
       "note": "HarperVia published the first English translation, by Sam Bett, of Sakamoto's two Japanese memoirs combined as Music Sets You Free, with the Japan Times review running September 7 ahead of the book's release.",
       "date": "2026-09"
-    },
-    {
-      "advisorId": "rosa",
-      "type": "article",
-      "title": "O sertão em movimento: 70 anos depois, \"Grande Sertão: Veredas\" segue mobilizando artistas",
-      "url": "https://www.otempo.com.br/entretenimento/2026/8/23/o-sertao-em-movimento-70-anos-depois-grande-sertao-veredas-segue-mobilizando-artistas",
-      "note": "Published August 23, 2026, this piece looks at how Grande Sertao: Veredas continues to inspire contemporary Brazilian artists seven decades after publication.",
-      "date": "2026-08"
     }
   ]
 }
