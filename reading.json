@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-14",
   "items": [
+    {
+      "advisorId": "dario",
+      "type": "interview",
+      "title": "Anthropic CEO Dario Amodei on AI risks",
+      "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-ai-risks/",
+      "note": "In a CBS 60 Minutes interview with Anderson Cooper that aired in mid December 2026, Amodei said he agrees with President Trump that superintelligence will be very powerful but argued it could overshoot, and said he is deeply uncomfortable with AI's future being decided by a few companies and a few people.",
+      "date": "2026-12"
+    },
+    {
+      "advisorId": "dario",
+      "type": "interview",
+      "title": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year",
+      "url": "https://thewrap.com/media-platforms/journalism/time-person-of-the-year-2026-dario-amodei/",
+      "note": "TIME named Dario Amodei its 2026 Person of the Year on December 10, 2026, following his solo cover profile after appearing in the 2025 group feature Architects of AI. The magazine disclosed that Salesforce, whose CEO Marc Benioff owns TIME, invests in Anthropic.",
+      "date": "2026-12"
+    },
+    {
+      "advisorId": "stanford",
+      "type": "article",
+      "title": "The Year in AI: 10 Stories From Stanford GSB",
+      "url": "https://www.gsb.stanford.edu/index.php/node/631433",
+      "note": "Stanford GSB Insights year end roundup published December 9, 2026 gathering ten of the school's AI stories from the past year, including work on AI and democracy and GSB alumni using AI at work.",
+      "date": "2026-12"
+    },
+    {
+      "advisorId": "lispector",
+      "type": "article",
+      "title": "O que uma cartomante da vida real tem a ver com A Hora da Estrela de Clarice Lispector",
+      "url": "https://www.oliberal.com/cultura/o-que-uma-cartomante-da-vida-real-tem-a-ver-com-a-hora-da-estrela-de-clarice-lispector-1.1202604",
+      "note": "O Liberal published this piece on December 9, 2026, the anniversary of Lispector's death, tracing the real fortune teller behind her novel A Hora da Estrela.",
+      "date": "2026-12"
+    },
+    {
+      "advisorId": "stanford",
+      "type": "article",
+      "title": "10 Stories to Help You Lead Better and Get Ahead",
+      "url": "https://www.gsb.stanford.edu/index.php/node/631423",
+      "note": "Stanford GSB Insights roundup published December 7, 2026 collecting ten pieces of practical research on pay, hierarchies, communication and getting ahead at work.",
+      "date": "2026-12"
+    },
+    {
+      "advisorId": "chamath",
+      "type": "podcast",
+      "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+      "url": "https://podscan.fm/e/ep_y7q4r8dg5wdpjzpn",
+      "note": "All-In Podcast episode 299 released December 5, 2026 with Chamath Palihapitiya, Jason Calacanis, David Sacks and David Friedberg, covering Warren Buffett's legacy, Jensen Huang facing scrutiny, chip export controls and AI related encryption risk.",
+      "date": "2026-12"
+    },
+    {
+      "advisorId": "lispector",
+      "type": "article",
+      "title": "Zezé Motta, moradora do imóvel de Clarice, janta com filho e neta da autora",
+      "url": "https://www.uai.com.br/app/entretenimento/colunistas/coluna-do-bandeira/2026/12/04/interna-coluna-do-bandeira,395837/zeze-motta-moradora-do-imovel-de-clarice-janta-com-filho-e-neta-da-autora.shtml",
+      "note": "A UAI column dated December 4, 2026 reports actress Zeze Motta, who lives in the apartment that was Clarice Lispector's last residence, hosted a dinner there with the writer's son and granddaughter.",
+      "date": "2026-12"
+    },
     {
       "advisorId": "sakamoto",
       "type": "music",
@@ -1000,6 +1056,22 @@
       "url": "https://www.japantimes.co.jp/culture/2026/09/07/books/ryuichi-sakamoto-biography-english/",
       "note": "HarperVia published the first English translation, by Sam Bett, of Sakamoto's two Japanese memoirs combined as Music Sets You Free, with the Japan Times review running September 7 ahead of the book's release.",
       "date": "2026-09"
+    },
+    {
+      "advisorId": "stone",
+      "type": "podcast",
+      "title": "Netflix CPTO on AI and the future of product and tech roles",
+      "url": "https://www.lennysnewsletter.com/p/netflix-cpto-on-ai-and-the-future",
+      "note": "Lenny's Podcast episode published July 19, 2026, in which Netflix Chief Product and Technology Officer Elizabeth Stone argues systems thinking, not narrow specialization, is becoming the most important skill in the AI era.",
+      "date": "2026-07"
+    },
+    {
+      "advisorId": "stone",
+      "type": "article",
+      "title": "Netflix Aims to Use AI to Help Viewers Manage Content Overload",
+      "url": "https://news.bloomberglaw.com/artificial-intelligence/netflix-aims-to-use-ai-to-help-viewers-manage-content-overload",
+      "note": "Coverage of Elizabeth Stone's remarks at the Bloomberg Tech conference in San Francisco on June 4, 2026, describing generative AI as a way to make Netflix content discovery more personalized, interactive, and immersive.",
+      "date": "2026-06"
     }
   ]
 }
